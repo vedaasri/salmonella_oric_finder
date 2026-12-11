@@ -1,1 +1,1 @@
-# salmonella_oric_finder
+# OriC and DnaA Box Finder
